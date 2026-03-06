@@ -1,0 +1,15 @@
+<nav>
+  <div class="logo">
+    <a routerLink="/" routerLinkActive="active">MOVIDY</a>
+  </div>
+  <ul>
+    <li><a routerLink="/" routerLinkActive="active">Inicio</a></li>
+    <li><a routerLink="/peliculas" routerLinkActive="active">Películas</a></li>
+    <li><a routerLink="/series" routerLinkActive="active">Series</a></li>
+    <li><a routerLink="/generos" routerLinkActive="active">Géneros</a></li>
+  </ul>
+  <div class="search">
+    <input type="text" [(ngModel)]="searchTerm" placeholder="Buscar película..." />
+    <span (click)="buscarPelicula()">🔍</span>
+  </div>
+</nav>

@@ -1,0 +1,107 @@
+
+<!-- Hero Section -->
+<section class="hero">
+  <video autoplay loop muted playsinline class="background-video">
+    <source src="../../assets/Video/MufasaBueno.mp4" type="video/mp4">
+    Tu navegador no soporta videos.
+  </video>
+  <div class="hero-content">
+    <h1>VER MUFASA: EL REY LEÓN</h1>
+    <div class="details">
+      <span>2024</span>
+      <span>⏳ 1h 58min</span>
+    </div>
+    <p>
+      Rafiki debe transmitir la leyenda de Mufasa a la joven cachorro de león Kiara, hija de Simba & Nala,
+      y con Timón y Pumba prestando su estilo característico. Mufasa, un cachorro huérfano, perdido y solo,
+      conoce a un simpático león llamado Taka, heredero de un linaje real...
+    </p>
+    <button class="watch-button">▶ VER AHORA</button>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+<div class="main-content">
+  
+  <h1>Top 8 Movidy</h1>
+  <nav class="breadcrumb">
+    <span>Películas</span> > <span>Estrenos</span>
+  </nav>
+  <div class="movies-grid">
+    <div class="movie" *ngFor="let movie of top8">
+      <a [routerLink]="['/pelicula', movie.id]">
+        <img [src]="movie.image" [alt]="movie.title" />
+        <p>{{ movie.title }}</p>
+      </a>
+    </div>
+  </div>
+  <hr class="divider" />
+
+  <!-- Estrenos -->
+  <h1>Estrenos</h1>
+  <nav class="breadcrumb">
+    <span>Películas</span> > <span>Estrenos</span>
+  </nav>
+  <div class="movies-grid">
+    <div class="movie" *ngFor="let movie of estrenos">
+      <a [routerLink]="['/pelicula', movie.id]">
+        <img [src]="movie.image" [alt]="movie.title" />
+        <p>{{ movie.title }}</p>
+      </a>
+    </div>
+  </div>
+  <hr class="divider" />
+
+  <!-- Añadidos -->
+  <h1>Añadidos</h1>
+  <nav class="breadcrumb">
+    <span>Películas</span> > <span>Añadidos</span>
+  </nav>
+  <div class="movies-grid">
+    <div class="movie" *ngFor="let movie of anadidos">
+      <a [routerLink]="['/pelicula', movie.id]">
+        <img [src]="movie.image" [alt]="movie.title" />
+        <p>{{ movie.title }}</p>
+      </a>
+    </div>
+  </div>
+  <hr class="divider" />
+
+  <!-- Películas Populares -->
+  <h1>Películas Populares</h1>
+  <nav class="breadcrumb">
+    <span>Películas</span> > <span>Películas Populares</span>
+  </nav>
+  <div class="movies-grid">
+    <div class="movie" *ngFor="let movie of populares">
+      <a [routerLink]="['/pelicula', movie.id]">
+        <img [src]="movie.image" [alt]="movie.title" />
+        <p>{{ movie.title }}</p>
+      </a>
+    </div>
+  </div>
+  <hr class="divider" />
+
+  <!-- Series Populares -->
+  <h1>Series Populares</h1>
+  <nav class="breadcrumb">
+    <span>Series</span> > <span>Series Populares</span>
+  </nav>
+  <div class="movies-grid">
+    <div class="movie" *ngFor="let serie of seriesPopulares">
+      <a [routerLink]="['/pelicula', serie.id]">
+        <img [src]="serie.image" [alt]="serie.title" />
+        <p>{{ serie.title }}</p>
+      </a>
+    </div>
+  </div>
+  <hr class="divider" />
+</div>

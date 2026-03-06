@@ -1,0 +1,123 @@
+
+
+
+<div class="main-content">
+  <!-- Accion -->
+  <h1>Accion</h1>
+  <nav class="breadcrumb">
+    <span>Películas/Series</span> > <span>Accion</span>
+  </nav>
+  <div class="movies-grid">
+    <div class="movie" *ngFor="let movie of Accion">
+      <a [routerLink]="['/pelicula', movie.id]"></a>
+      <img [src]="movie.image" [alt]="movie.title" />
+      <p>{{ movie.title }}</p>
+    </div>
+  </div>
+
+
+  
+  <hr class="divider" />
+
+  
+
+  <!-- Animacion -->
+  <h1>Animacion</h1>
+  <nav class="breadcrumb">
+    <span>Películas/Series</span> > <span>Animacion</span>
+  </nav>
+  <div class="movies-grid">
+    <div class="movie" *ngFor="let movie of Animacion">
+      <a [routerLink]="['/pelicula', movie.id]"></a>
+      <img [src]="movie.image" [alt]="movie.title" />
+      <p>{{ movie.title }}</p>
+    </div>
+  </div>
+  <hr class="divider" />
+
+  <!-- C Ficcion -->
+  <h1>C Ficcion</h1>
+  <nav class="breadcrumb">
+    <span>Películas/Series</span> > <span>Ciencia Ficcion</span>
+  </nav>
+  <div class="movies-grid">
+    <div class="movie" *ngFor="let movie of Ficcion">
+      <a [routerLink]="['/pelicula', movie.id]"></a>
+      <img [src]="movie.image" [alt]="movie.title" />
+      <p>{{ movie.title }}</p>
+    </div>
+  </div>
+  <hr class="divider" />
+
+  <!-- Comedia -->
+  <h1>Comedia</h1>
+  <nav class="breadcrumb">
+    <span>Peliculas/Series</span> > <span>Comedia</span>
+  </nav>
+  <div class="movies-grid">
+    <div class="movie" *ngFor="let serie of Comedia">
+      <a [routerLink]="['/pelicula', serie.id]"></a>
+      <img [src]="serie.image" [alt]="serie.title" />
+      <p>{{ serie.title }}</p>
+    </div>
+  </div>
+  <hr class="divider" />
+
+
+    <!-- Terror -->
+    <h1>Terror</h1>
+    <nav class="breadcrumb">
+      <span>Películas/Series</span> > <span>Terror</span>
+    </nav>
+    <div class="movies-grid">
+      <div class="movie" *ngFor="let movie of Terror">
+        <a [routerLink]="['/pelicula', movie.id]"></a>
+        <img [src]="movie.image" [alt]="movie.title" />
+        <p>{{ movie.title }}</p>
+      </div>
+    </div>
+    <hr class="divider" />
+
+    
+    <!-- Familia -->
+    <h1>Familia</h1>
+    <nav class="breadcrumb">
+      <span>Películas/Series</span> > <span>Familia</span>
+    </nav>
+    <div class="movies-grid">
+      <div class="movie" *ngFor="let movie of Familia">
+        <a [routerLink]="['/pelicula', movie.id]"></a>
+        <img [src]="movie.image" [alt]="movie.title" />
+        <p>{{ movie.title }}</p>
+      </div>
+    </div>
+    <hr class="divider" />
+
+    <!-- Romance -->
+    <h1>Romance</h1>
+    <nav class="breadcrumb">
+      <span>Películas/Series</span> > <span>Romance</span>
+    </nav>
+    <div class="movies-grid">
+      <div class="movie" *ngFor="let movie of Romance">
+        <a [routerLink]="['/pelicula', movie.id]"></a>
+        <img [src]="movie.image" [alt]="movie.title" />
+        <p>{{ movie.title }}</p>
+      </div>
+    </div>
+    <hr class="divider" />
+
+    <!-- Suspense -->
+    <h1>Suspense</h1>
+    <nav class="breadcrumb">
+      <span>Películas/Series</span> > <span>Suspense</span>
+    </nav>
+    <div class="movies-grid">
+      <div class="movie" *ngFor="let movie of Suspense">
+        <a [routerLink]="['/pelicula', movie.id]"></a>
+        <img [src]="movie.image" [alt]="movie.title" />
+        <p>{{ movie.title }}</p>
+      </div>
+    </div>
+    <hr class="divider" />
+</div>

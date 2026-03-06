@@ -1,0 +1,163 @@
+.hero {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 50px;
+  color: white;
+  margin-bottom: 20px; /* Espacio entre esta sección y el contenido principal */
+}
+
+.background-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+}
+
+
+.hero-content {
+  position: relative;
+  max-width: 600px;
+  z-index: 1;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.details {
+  display: flex;
+  gap: 15px;
+  font-size: 1rem;
+  opacity: 0.8;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 1rem;
+  line-height: 1.5;
+  opacity: 0.9;
+}
+
+.watch-button {
+  background: rgba(0, 0, 0, 0.7);
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.watch-button:hover {
+  background: rgba(255, 0, 0, 0.8);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.breadcrumb {
+  font-size: 14px;
+  color: #bbb;
+  margin-bottom: 20px;
+  display: flex;
+  gap: 5px;
+}
+
+.breadcrumb span {
+  color: #bbb;
+}
+
+.breadcrumb span:hover {
+  color: white;
+}
+
+
+
+.separacion {
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: 75px;
+  margin-left: 60px;
+}
+h1 {
+  color: white;
+  font-size: 28px; /* Aumenta el tamaño del título */
+  font-weight: bold;
+  margin-bottom: 15px;
+  letter-spacing: 1px; /* Añade más separación entre letras */
+  text-transform: none;
+}
+
+.movies-grid {
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: 25px;
+  margin-left: 50px;
+}
+
+.movie {
+  width: 200px; /* Tamaño de las tarjetas más grande */
+  text-align: center;
+}
+
+.movie img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.movie img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.movie p {
+  margin-top: 10px;
+  color: white;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+.movie a {
+  text-decoration: none;
+}
+
+.divider {
+  margin: 40px 0;
+  border: none;
+  border-top: 1px solid #333;
+}

@@ -1,0 +1,91 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    padding: 20px;
+    background-color: black;
+}
+
+h1 {
+    padding-top: 5%;
+    padding-bottom: 2%;
+    font-family: 'Climate Crisis', cursive;
+    font-size: 2rem;
+    color: yellow;
+    margin-bottom: 20px;
+    text-align: center;
+}
+h2{
+    margin-bottom: 10%;
+    color: green;
+}
+p{
+ color: white; 
+ margin-right: 30%;  
+}
+
+.image-group {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+
+.image-container {
+    width: 200px;
+    text-align: center;
+}
+
+.image-container img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.image-container img:hover {
+    transform: scale(1.05);
+}
+
+.image-title {
+    margin-top: 8px;
+    font-size: 1rem;
+    color: #333;
+}
+
+
+.movie-container {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin: 20px;
+  }
+  
+  .movie-image {
+    flex: 1;
+    margin-right: 20px;
+  }
+  
+  .movie-image img {
+    width: 100%;
+    max-width: 300px; /* Ajusta el tamaño de la imagen */
+    border-radius: 8px;
+  }
+  
+  .movie-description {
+    flex: 2;
+  }
+  
+  .movie-description h2 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+  }
+  
+  .movie-description p {
+    font-size: 1rem;
+    line-height: 1.6;
+  }

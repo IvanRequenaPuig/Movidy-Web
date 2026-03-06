@@ -1,0 +1,11 @@
+<div class="main-content">
+  <!-- Título de las series -->
+  <h1>Series </h1>
+  <!-- Galería de series -->
+  <div class="movies-grid">
+    <div class="movie" *ngFor="let serie of seriesPopulares">
+      <img [src]="serie.image" [alt]="serie.title" />
+      <p>{{ serie.title }}</p>
+    </div>
+  </div>
+</div>

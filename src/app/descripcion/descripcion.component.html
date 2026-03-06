@@ -1,0 +1,482 @@
+<!-- Película 1 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 1">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+
+<!-- Película 2 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 2">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+
+<!-- Película 3 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 3">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+
+<!-- Película 4 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 4">
+  <div class="pelicula-video" [ngClass]="'id' + pelicula.id">
+    <!-- El video se establecerá como fondo en CSS -->
+  </div>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+<!-- Película 5 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 5">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+
+<!-- Película 6 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 6">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+
+<!-- Película 7 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 7">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+
+<!-- Película 8 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 8">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+
+<!-- Película 9 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 9">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+
+<!-- Película 10 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 10">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+
+<!-- Película 11 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 11">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+
+<!-- Película 12 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 12">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+
+<!-- Película 13 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 13">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+
+<!-- Película 14 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 14">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+
+<!-- Película 15 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 15">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+
+<!-- Película 16 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 16">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+
+<!-- Película 17 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 17">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+
+<!-- Película 18 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 18">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+
+<!-- Película 19 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 19">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+<!-- Película 20 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 20">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+
+<!-- Película 21 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 21">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+
+<!-- Película 22 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 22">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+
+<!-- Película 23 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 23">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+
+<!-- Película 24 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 24">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+
+<!-- Película 25 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 25">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+
+<!-- Película 26 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 26">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+
+<!-- Película 27 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 27">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+
+<!-- Película 28 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 28">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+
+<!-- Película 29 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 29">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+
+<!-- Película 30 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 30">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+
+<!-- Película 30 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 31">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+
+<!-- Película 32 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 32">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+
+<!-- Película 33 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 33">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+
+
+<!-- Película 34 -->
+<div class="pelicula-detalle" *ngIf="pelicula.id === 34">
+  <video autoplay muted loop class="pelicula-video">
+    <source [src]="pelicula.videoUrl" type="video/mp4" />
+  </video>
+  <div class="pelicula-info">
+    <h1>{{ pelicula.title }}</h1>
+    <p><strong>Duración:</strong> {{ pelicula.duration }} minutos</p>
+    <p><strong>Descripción:</strong> {{ pelicula.description }}</p>
+    <p><strong>Género:</strong> {{ pelicula.genre }}</p>
+  </div>
+  <img [src]="pelicula.image" [alt]="pelicula.title" class="pelicula-imagen" />
+</div>
+
+
+
+
+<!-- Caso de Película no encontrada -->
+<div *ngIf="!pelicula">
+  <p>Película no encontrada.</p>
+</div>

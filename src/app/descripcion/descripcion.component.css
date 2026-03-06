@@ -1,0 +1,32 @@
+.pelicula-detalle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  padding: 50px;
+  background-color: #141414;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.pelicula-info {
+  flex: 1;
+  max-width: 50%;
+}
+
+.pelicula-info h1 {
+  font-size: 2.8rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.pelicula-info p {
+  font-size: 1.2rem;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.pelicula-imagen {
+  max-width: 40%;
+  border-radius: 10px;
+}

@@ -1,0 +1,102 @@
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #222;
+  color: white;
+}
+
+nav .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  transition: color 0.3s ease-in-out;
+}
+
+nav ul li a:hover {
+  color: #f0c040;
+}
+
+nav .search {
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: transform 0.3s ease-in-out;
+}
+
+nav .search i {
+  color: white;
+}
+
+nav .search:hover {
+  transform: scale(1.2); /* Amplía el ícono al pasar el cursor */
+  color: #f0c040; /* Cambia el color del ícono */
+}
+
+
+.search {
+  display: flex;
+  align-items: center;
+  background: #222;
+  padding: 8px 12px;
+  border-radius: 25px;
+  border: 1px solid #444;
+  transition: 0.3s;
+}
+
+.search:hover {
+  border-color: #fff;
+}
+
+.search input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  padding: 8px;
+  width: 200px;
+  font-size: 16px;
+}
+
+.search input::placeholder {
+  color: #aaa;
+}
+
+.search span {
+  cursor: pointer;
+  font-size: 20px;
+  margin-left: 8px;
+  transition: 0.3s;
+}
+
+.search span:hover {
+  transform: scale(1.2);
+  color: #00bcd4;
+}
+
+.logo a {
+  text-decoration: none; /* Quita el subrayado */
+  color: white; /* Texto en blanco */
+  font-size: 24px; /* Ajusta el tamaño si es necesario */
+  font-weight: bold; /* Mantiene el grosor del texto */
+}
+
+.logo a:hover {
+  color: #ff0000; /* Opcional: Cambia de color al pasar el cursor */
+}

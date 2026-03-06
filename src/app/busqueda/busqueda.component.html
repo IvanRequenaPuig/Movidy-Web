@@ -1,0 +1,32 @@
+<div class="busqueda-container">
+  <h2>Resultados de la búsqueda</h2>
+
+
+
+  <div class="resultados-grid">
+    <div *ngFor="let movie of resultados" class="card" (click)="flipCard(movie.id)">
+      <div class="card-inner" [class.flipped]="isFlipped[movie.id]">
+        <!-- Parte delantera -->
+        <div class="card-front">
+          <img [src]="movie.image" [alt]="movie.title" />
+        </div>
+        <!-- Parte trasera -->
+        <div class="card-back">
+          <h2>{{ movie.title }}</h2>
+          <p><strong>Año:</strong> {{ movie.year }}</p>
+          <p><strong>Género:</strong> {{ movie.genre }}</p>
+          <p><strong>Duración:</strong> {{ movie.duration }} min</p>
+          <button (click)="verPelicula(movie.id); $event.stopPropagation();">Ver Detalles</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div *ngIf="resultados.length === 0" class="no-results">
+    <svg>
+      <text x="50%" y="50%" dy=".35em" text-anchor="middle">
+        No se encontraron resultados
+      </text>
+    </svg>
+  </div>
+</div>

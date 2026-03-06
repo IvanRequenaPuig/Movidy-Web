@@ -1,0 +1,44 @@
+
+
+.main-content {
+    color: white;
+    padding: 20px;
+    background-color: #141414;
+  }
+  
+  .breadcrumb {
+    font-size: 14px;
+    color: #bbb;
+    margin-bottom: 20px;
+  }
+  
+  .movies-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-left: 80px; /* Separación a la izquierda */
+  }
+  
+  .movie {
+    width: 180px; /* Tamaño de las tarjetas */
+    text-align: center;
+  }
+  
+  .movie img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  }
+  
+  .movie img:hover {
+    transform: scale(1.1); /* Amplía la imagen al 110% */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3); /* Añade un efecto de sombra */
+  }
+  
+  .divider {
+    margin: 40px 0;
+    border: none;
+    border-top: 1px solid #333;
+  }
+  

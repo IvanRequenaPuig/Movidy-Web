@@ -1,0 +1,46 @@
+.main-content {
+  color: white;
+  padding: 20px;
+  background-color: #141414;
+  text-align: center; /* Centrar contenido */
+}
+
+h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 18px;
+  color: #bbb;
+  margin-bottom: 30px;
+}
+
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); /* Ajuste automático */
+  gap: 20px;
+  justify-content: center; /* Centrar contenido en el grid */
+}
+
+.movie {
+  text-align: center;
+}
+
+.movie img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.movie img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.movie p {
+  margin-top: 10px;
+  font-size: 16px;
+  color: #fff;
+}
